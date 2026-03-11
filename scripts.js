@@ -18,18 +18,16 @@ function getComputer() {
     return Rock;
   } else return scissors;
 }
-getComputer();
+// getComputer();
 
 // this code consol-log the getComputer choice.
 console.log(getComputer());
 
 // this code gets effectively the player input/variables
-// let getHuman = prompt("Please Input your Guess", "");
+let getHuman = prompt("Please Input your Guess", "");
 
-// const humanScore = 0;
-// const computerScore = 0;
-
-function PlayGame(humanScore = 0, computerScore = 0) {
+function PlayRound(humanScore = 0, computerScore = 0) {
+  // this code gets any inputed string to become lowercase
   let player = getHuman.toLowerCase();
 
   if (player === "scissors" && getComputer() === "scissors") {
@@ -50,9 +48,18 @@ function PlayGame(humanScore = 0, computerScore = 0) {
     computerScore++;
     console.log("NO Value, You LOST, Computer WON!");
     console.log(`Computer points is ${computerScore}`);
-  } else computerScore++;
-  console.log("You LOST, Computer WON!");
-  console.log(`Computer points is ${computerScore}`);
+  } else {
+    computerScore++;
+    console.log("You LOST, Computer WON!");
+    console.log(`Computer points is ${computerScore}`);
+  }
 }
 
-PlayGame();
+// PlayRound();
+
+function PlayGame(n){
+for (n = 0; n <= 5; n++){
+  PlayRound()
+}
+}
+PlayGame(1)
