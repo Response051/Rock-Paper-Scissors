@@ -24,11 +24,17 @@ function getComputer() {
 console.log(getComputer());
 
 // this code gets effectively the player input/variables
-let getHuman = prompt("Please Input your Guess", "");
+let getHuman = () => {
+  let enter = prompt("Please Input your Guess", "");
+  return enter;
+};
+
 
 function PlayRound(humanScore = 0, computerScore = 0) {
-  // this code gets any inputed string to become lowercase
-  let player = getHuman.toLowerCase();
+  // this code gets any inputted string to become lowercase
+  let entered = getHuman();
+  console.log(entered);
+  let player = entered.toLowerCase();
 
   if (player === "scissors" && getComputer() === "scissors") {
     console.log("Its A Tie!");
@@ -55,11 +61,12 @@ function PlayRound(humanScore = 0, computerScore = 0) {
   }
 }
 
-// PlayRound();
+PlayRound();
 
-function PlayGame(n){
-for (n = 0; n <= 5; n++){
-  PlayRound()
+function PlayGame(n) {
+  for (n = 1; n <= 5; n++) {
+    getComputer();
+    PlayRound();
+  }
 }
-}
-PlayGame(1)
+// PlayGame(3)
