@@ -70,7 +70,8 @@ function PlayGame(n) {
     PlayRound();
   }
 }
-PlayGame();
+// PlayGame();
 
 // Issues; i want to log out the total result of the game and make the getHuman() function
-// to prompt just once.
+// to prompt just five times as stated in the loop.
+// the prompt alerts 10 times and give the result for 5times.
