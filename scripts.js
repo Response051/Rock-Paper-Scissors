@@ -16,9 +16,10 @@ function getComputer() {
     return Paper;
   } else if (random === 2) {
     return Rock;
-  } else return scissors;
+  } else {
+    return scissors;
+  }
 }
-// getComputer();
 
 // this code consol-log the getComputer choice.
 console.log(getComputer());
@@ -29,12 +30,10 @@ let getHuman = () => {
   return enter;
 };
 
-
+// This code plays a Round of the game and consol out a winner or a loser
 function PlayRound(humanScore = 0, computerScore = 0) {
   // this code gets any inputted string to become lowercase
-  let entered = getHuman();
-  console.log(entered);
-  let player = entered.toLowerCase();
+  let player = getHuman().toLowerCase();
 
   if (player === "scissors" && getComputer() === "scissors") {
     console.log("Its A Tie!");
@@ -61,12 +60,17 @@ function PlayRound(humanScore = 0, computerScore = 0) {
   }
 }
 
-PlayRound();
+
+// this code loops through the game 5times
 
 function PlayGame(n) {
   for (n = 1; n <= 5; n++) {
+    getHuman();
     getComputer();
     PlayRound();
   }
 }
-// PlayGame(3)
+PlayGame();
+
+// Issues; i want to log out the total result of the game and make the getHuman() function
+// to prompt just once.
