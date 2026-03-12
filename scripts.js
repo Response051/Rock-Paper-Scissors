@@ -58,8 +58,12 @@ function PlayRound(humanScore = 0, computerScore = 0) {
     console.log("You LOST, Computer WON!");
     console.log(`Computer points is ${computerScore}`);
   }
+  // if (player) {
+  //   totalScore = +humanScore;
+  // } else {
+  //   totalScore = +computerScore;
+  // }
 }
-
 
 // this code loops through the game 5times
 
